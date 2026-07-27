@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="cadeado">🔒</div>
+        <h1 class="titulo">Gerador de senhas</h1>
+        <h2 class="subtitulo">Gere instantaneamente uma senha aleatória e segura</h2>
+    </header>
+
+    <main class="container">
+        <div class="caixa-senha">
+            <span class="texto-senha-label">Senha</span>
+            <input type="text" id="senha-display" value="senha" readonly>
+        </div>
+
+        <div class="caixa-personalizacao">
+            <p class="titulo-personalize"><strong>Personalize sua senha</strong></p>
+
+            <div class="grid-opcoes">
+                <div class="opcao-item">
+                    <p>Número de caracteres</p>
+                    <div class="controle-numero">
+                        <button id="btn-menos">-</button>
+                        <span id="tamanho-senha">12</span>
+                        <button id="btn-mais">+</button>
+                    </div>
+                </div>
+
+                <div class="opcao-item">
+                    <p>Características da senha</p>
+                    <label><input type="checkbox" id="chk-maiusculas" checked> Letras maiúsculas</label>
+                    <label><input type="checkbox" id="chk-minusculas" checked> Letras minúsculas</label>
+                    <label><input type="checkbox" id="chk-numeros" checked> Números</label>
+                    <label><input type="checkbox" id="chk-simbolos" checked> Símbolos</label>
+                </div>
+
+                <div class="opcao-item">
+                    <p>Força da senha</p>
+                    <div id="indicador-forca" class="forca-media"></div>
+                </div>
+            </div>
+            
+            <button id="btn-gerar">Gerar Nova Senha</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
